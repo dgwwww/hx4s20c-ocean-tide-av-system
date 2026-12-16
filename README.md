@@ -22,7 +22,7 @@
 | `固化文件/海洋展馆FPGA潮汐音画系统.bit` | 当前板上固化版本对应的配置文件 |
 | `文档/技术报告.pdf` | 系统设计、资源、时序和验证报告 |
 
-TF 卡原始镜像及包含工程和镜像的完整 RAR 包位于 [v1.0.0 发布页](https://github.com/bvsdehdshfbs300-debug/hx4s20c-ocean-tide-av-system/releases/tag/v1.0.0)，未直接提交到 Git 历史。
+TF 卡原始镜像及包含工程和镜像的完整 RAR 包位于 [v1.0.0 发布页](https://github.com/dgwwww/hx4s20c-ocean-tide-av-system/releases/tag/v1.0.0)，未直接提交到 Git 历史。
 
 ## 构建与运行
 
